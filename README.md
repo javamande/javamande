@@ -1,16 +1,18 @@
-## Hi there 👋
+# Magnus Mølgaard Andersen
 
-<!--
-**javamande/javamande** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cand.it i Software Design  
+Interesser: IT-arkitektur, distribuerede systemer, integration og sikkerhed
 
-Here are some ideas to get you started:
+## Udvalgte projekter
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Distributed Key Generation (DKG)
+Implementering af distribueret nøgleprotokol i Java.
+Fokus: systemarkitektur, flerpartslogik, sikkerhedsantagelser.
+
+→ https://github.com/classmande/NAP-DKG-in-java
+
+### Kommunikationsplatform
+Chat-system med realtidsdataflow og backend-integration.
+Fokus: frontend-backend-arkitektur og cloud-integration.
+
+→ https://github.com/lubrozz/TID-Group8
